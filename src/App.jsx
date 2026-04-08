@@ -451,10 +451,22 @@ export default function App() {
     await new Promise((r) => setTimeout(r, 100));
 
     try {
-      const dataUrl = await toPng(profileRef.current, {
+      const node = profileRef.current;
+      const width = node.scrollWidth;
+      const height = node.scrollHeight;
+      const dataUrl = await toPng(node, {
         cacheBust: true,
         pixelRatio: 2,
         backgroundColor: '#000000',
+        width,
+        height,
+        canvasWidth: width,
+        canvasHeight: height,
+        style: {
+          transform: 'none',
+          margin: '0',
+          maxWidth: 'none',
+        },
       });
       const link = document.createElement('a');
       link.download = `LinkedIn_${perfil.nombre.replace(/\s+/g, '_')}_Humo.png`;
