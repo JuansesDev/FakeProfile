@@ -169,7 +169,32 @@ const descripciones = [
   "Construyo equipos de alto rendimiento eliminando perfiles que cuestionan decisiones. Mi modelo de liderazgo 'high-trust' funciona perfectamente cuando todos los integrantes están alineados con mis ideas previas.",
   "He llevado a tres compañías a través de procesos de turnaround exitosos. Definimos 'éxito' como cualquier resultado posterior al despido del 30% de la plantilla, independientemente del comportamiento del revenue.",
   "Mi propósito profesional es democratizar el acceso a [insertar industria]. Lo hago vendiendo una suscripción premium con paywall en todas las funcionalidades útiles y un free tier limitado a la pantalla de bienvenida.",
-  "Especialista en Customer Success con 15 años de experiencia gestionando clientes que no usan el producto. Mi métrica favorita es el NPS, especialmente porque excluye a los detractores tras una segmentación creativa de la base."
+  "Especialista en Customer Success con 15 años de experiencia gestionando clientes que no usan el producto. Mi métrica favorita es el NPS, especialmente porque excluye a los detractores tras una segmentación creativa de la base.",
+  "Junior Full Stack Developer con más de 20 años de experiencia comprobable en React, Vue, Angular, Svelte, Solid, Qwik, Astro, Next, Nuxt, Remix y otros 30 frameworks que aún no han salido al público. Disponible para trabajar gratis en grandes empresas a cambio de exposición y aprendizaje continuo.",
+  "Recién egresado con dominio nativo de 47 tecnologías, certificado en cinco clouds simultáneamente y autor de tres libros de arquitectura distribuida. Busco mi primera oportunidad laboral por un salario simbólico para demostrar pasión y compromiso real con el ecosistema tech.",
+  "Self-taught developer con 8 años de experiencia en producción habiendo cumplido recientemente los 22. Domino el stack completo de moda y los tres anteriores. Entrego features los sábados a las 3 AM porque es cuando rinde mi creatividad.",
+  "Senior Software Engineer con 12 años usando frameworks que tienen 4 años de existencia. Me especializo en migrar proyectos estables hacia arquitecturas experimentales para mantenerme alineado con las últimas tendencias del Hacker News frontpage.",
+  "Backend Engineer especializado en sistemas de baja latencia. He optimizado el tiempo de respuesta de un endpoint interno de 200ms a 198ms tras seis meses de refactoring, cuatro reescrituras totales y dos cambios de lenguaje de programación.",
+  "Frontend Engineer obsesionado con la pixel perfection. Implementé un sistema de design tokens propietario con 1.200 variables CSS para una página de aterrizaje con tres botones. La migración del equipo aún no ha sido completada.",
+  "DevOps Engineer responsable de la pipeline de CI/CD corporativa. Cada deploy a producción requiere actualmente la aprobación manual de seis personas, tres scripts personalizados, dos integraciones de terceros y un ritual con velas aromáticas los viernes por la tarde.",
+  "Cloud Architect Certified Professional. Diseñé una arquitectura multi-cloud activa-activa con failover automático entre cinco regiones para alojar la página de contacto de la empresa. La factura mensual cubre cómodamente mi salario y el del equipo de FinOps que la audita.",
+  "Mobile Developer especializado en React Native, Flutter, Kotlin Multiplatform, Swift, Java nativo y Cordova. Reescribí la misma app de calculadora interna seis veces en cuatro años para evaluar cuál tecnología ofrecía mejor developer experience. Ninguna llegó a producción.",
+  "Data Scientist con maestría en Machine Learning aplicado. Mantengo en producción 14 modelos predictivos cuyos resultados son revisados por el equipo de negocio antes de tomar decisiones basadas en intuición. La precisión del modelo es del 94%, la del intuición del 51%.",
+  "QA Engineer con foco en calidad end-to-end. Documenté 3.400 bugs en el último año, de los cuales 12 fueron priorizados por el Product Owner y 2 llegaron a corregirse antes del cierre del sprint. Mi tasa de descubrimiento se mantiene constante.",
+  "Product Manager senior con experiencia liderando squads multidisciplinarios. Mi rutina diaria consiste en 14 reuniones de 30 minutos donde los equipos me explican el contexto técnico que olvido al entrar a la siguiente reunión. Soy un puente humano entre desconocidos.",
+  "UX Designer con foco en design systems escalables. Diseñé 17 variantes del mismo botón primario en Figma, todas aprobadas por el comité de diseño y ninguna implementada en producción. Mi portfolio de Dribbble está actualizado, mi código no.",
+  "Growth Hacker con experiencia en B2B SaaS. He generado pipeline cualificado mediante una combinación de cold outreach, ABM, content marketing y compra masiva de seguidores en LinkedIn. El CAC es alto pero las métricas del dashboard ejecutivo se ven impecables.",
+  "SEO Specialist con dominio de Google Search Console, Ahrefs y SEMrush. Mi enfoque consiste en publicar 40 artículos mensuales generados por IA, cada uno optimizado para una long-tail keyword distinta. El tráfico orgánico ha crecido un 800% en sesiones de 3 segundos.",
+  "Solutions Architect con experiencia integrando sistemas legacy con APIs modernas. Mi mayor logro fue conectar un AS/400 de 1996 con una arquitectura serverless a través de siete capas de middleware, dos service buses y un archivo CSV intermedio que se actualiza por FTP cada hora.",
+  "Cybersecurity Specialist certificado en CISSP, CEH, OSCP y otras 12 siglas que el equipo de RRHH no entiende pero pondera positivamente. Mi recomendación principal de seguridad sigue siendo cambiar la contraseña del admin, ignorada por la dirección desde 2021.",
+  "Site Reliability Engineer responsable del 99.99% de uptime. Logré la métrica redefiniendo 'downtime' como cualquier interrupción superior a 60 minutos consecutivos. Los incidentes de menor duración se clasifican internamente como 'comportamiento esperado del sistema'.",
+  "Tech Lead de un equipo de 12 ingenieros. Dedico el 80% de mi tiempo a reuniones de alineación, el 15% a revisar PRs sin contexto y el 5% restante a explicar a stakeholders por qué nada está terminado. Ya no recuerdo cómo se escribe código.",
+  "Engineering Manager reconvertido a partir de un perfil técnico hace 6 meses. Mi nueva responsabilidad es proteger al equipo de las distracciones organizacionales, lo que cumplo participando personalmente en todas las distracciones organizacionales para informarles después.",
+  "Blockchain Developer con experiencia desde 2017. He desplegado smart contracts en 14 blockchains distintas, todas elegidas durante el ciclo de hype correspondiente. Mi cartera personal es prueba viviente de la volatilidad del mercado y de mi capacidad analítica.",
+  "AI Engineer con foco en LLMs. Mi día a día consiste en probar prompts en distintos modelos generativos para encontrar el que produzca el output deseado, copiarlo a un archivo de configuración y presentarlo en el siguiente all-hands como innovación propietaria.",
+  "Database Administrator de un cluster PostgreSQL crítico. Llevo 11 años postergando la migración a la versión más reciente porque cada upgrade rompe alguna funcionalidad indocumentada que solo yo conozco. Mi indispensabilidad es mi mejor estrategia de retención.",
+  "Junior Developer con tres años de experiencia laboral, ocho años en proyectos personales, doce años haciendo tutoriales y desde siempre apasionado del código. Busco posición Senior con salario de Junior porque entiendo que el aprendizaje es la verdadera compensación a largo plazo.",
+  "Open Source Contributor con commits en más de 200 repositorios. La mayoría son correcciones de typos en READMEs, pero figuran en mi GitHub como aportes a proyectos relevantes del ecosistema. Recientemente actualicé la versión de Lodash en seis librerías abandonadas."
 ];
 
 const empresas = [
@@ -213,6 +238,29 @@ const carreras = [
   "Master in Corporate Finance", "B.S. in Information Systems",
   "Master in Human Capital Strategy", "Programa de Alta Dirección",
   "Bachelor of Engineering in Software", "Master in Customer Experience"
+];
+
+const experienciasDB = [
+  "Liderando la transición de arquitecturas monolíticas hacia ecosistemas serverless orientados a eventos. Redujimos la latencia del TTI en un 0.4% utilizando Rust y WebAssembly en el edge, generando un impacto transversal en los KPIs del Q3.",
+  "Responsable de la estrategia de innovación corporativa. Coordino comités multidisciplinarios para identificar oportunidades emergentes en mercados sin demanda probada y archivar las conclusiones en un repositorio compartido al que nadie tiene acceso de lectura.",
+  "Lidero un equipo distribuido de 32 personas en seis zonas horarias. Mi enfoque consiste en mantener reuniones simultáneas en tres husos horarios para asegurar que ningún colaborador descanse el mismo día que el resto del equipo.",
+  "A cargo de la transformación cultural de la organización. Implementé un nuevo set de valores corporativos formulados en inglés, una guía de comportamiento esperado de 142 páginas y mesas de ping-pong en cada planta del edificio.",
+  "Diseño e implementación de la estrategia data-driven de la unidad. Tomamos decisiones rigurosamente basadas en datos siempre que esos datos respalden la intuición previa del comité ejecutivo. Caso de éxito reconocido en la newsletter interna.",
+  "Liderazgo del programa de Continuous Performance Feedback. Reemplazamos las evaluaciones anuales por revisiones semanales documentadas en una plantilla propietaria de 27 campos obligatorios. La productividad operativa se ajustó proporcionalmente.",
+  "Responsable de la migración estratégica a una arquitectura cloud-native multi-region en AWS, Azure y GCP simultáneamente. Triplicamos la factura mensual de infraestructura para alojar una landing page de tres secciones, alineada con la visión long-term de la compañía.",
+  "Lidero la iniciativa de Wellness Corporativo. Implementé sesiones obligatorias de meditación los lunes a las 6:30 AM y eliminé las pausas de café para optimizar la concentración profunda. El NPS interno descendió pero el OKR de bienestar quedó cumplido.",
+  "Owner del programa de adopción de IA generativa en la organización. Tras 14 meses, el principal entregable es un chatbot interno que reformula los emails en tono más positivo antes de enviarlos al destinatario.",
+  "A cargo de la gobernanza de microservicios. Diseñé un modelo de ownership descentralizado donde cada equipo es responsable de sus servicios, sus dependencias y de averiguar quién mantiene los servicios que dejaron de tener equipo.",
+  "Lidero el área de Customer Centricity. Mi mayor logro ha sido incorporar la palabra 'cliente' en los mission statements de los 47 equipos internos. La satisfacción del cliente real no se ha medido para no desviar el enfoque.",
+  "Responsable de la estrategia de Hybrid Work. Diseñé el modelo oficial: tres días presenciales obligatorios, dos remotos sujetos a aprobación del manager y una reunión semanal de oficina obligatoria los viernes a las 5 PM.",
+  "Lidero la transformación del área de People Operations. Implementé encuestas de pulso semanales cuyos resultados se discuten trimestralmente en comité ejecutivo y se archivan sin acciones derivadas. El engagement con la encuesta cayó del 80% al 12%.",
+  "Diseño y ejecución del roadmap estratégico a cinco años. El documento final tiene 84 páginas, fue revisado dos veces y archivado tras el siguiente cambio de CEO. Mi rol fue posteriormente expandido para liderar el siguiente roadmap.",
+  "Responsable de la operación global de un portfolio de productos B2B SaaS. Consolidé 14 herramientas de comunicación interna en una única solución basada en Notion, Slack, Teams, Confluence y SharePoint integradas vía Zapier.",
+  "Liderazgo end-to-end de la estrategia ESG corporativa. Redefinimos 'oficina verde' como reducir el papel reciclable a la mitad y compensamos las emisiones con certificados de árboles plantados en jurisdicciones no verificables externamente.",
+  "Responsable del rediseño completo del proceso de onboarding. Estructuré un programa de seis semanas con 142 módulos obligatorios y un examen final certificable. La tasa de finalización antes de la primera renuncia es del 41%.",
+  "Owner del Centro de Excelencia en Inteligencia Artificial de la compañía. Lidero un equipo dedicado a explorar casos de uso, evaluar proveedores, asistir a conferencias del sector y producir informes que ningún C-Level ha terminado de leer.",
+  "Lidero la estrategia de Digital Transformation. Mi enfoque combina design thinking, growth hacking y reuniones a las 7 AM. Convencí al board de invertir en blockchain en 2021, en NFTs en 2022 y en IA generativa en 2023, en orden cronológico.",
+  "A cargo de la implementación del marco SAFe a escala organizacional. Generamos 14 nuevos roles de coordinación y redujimos la velocity del equipo en un 60%, todo según el plan original presentado al comité de dirección."
 ];
 
 const proyectosDB = [
@@ -270,7 +318,65 @@ const mensajesGuardar = [
   "Empaquetando tu personal branding..."
 ];
 
+const anunciosTitulo = [
+  "Escala tu startup al siguiente nivel de funding.",
+  "Lleva tu liderazgo a la próxima dimensión ejecutiva.",
+  "Descubre el playbook secreto del hipercrecimiento.",
+  "Conecta con los founders más influyentes del ecosistema.",
+  "Domina la nueva era del management aumentado por IA.",
+  "Transforma tu carrera con metodologías Fortune 500.",
+  "Únete al círculo privado de los top performers globales.",
+  "Aprende a vender humo como los grandes consultores."
+];
+
+const anunciosCuerpo = [
+  "descubre cómo liderar la tracción B2B con nuestra masterclass en Growth Loops.",
+  "accede al programa exclusivo de mentoring con ex-VPs de Fortune 500.",
+  "aprende a estructurar tu Series A en menos de 6 meses con nuestro framework propietario.",
+  "domina el arte del Executive Storytelling con nuestro bootcamp intensivo de fin de semana.",
+  "potencia tu personal brand con nuestra metodología de Thought Leadership al estilo Silicon Valley.",
+  "conviértete en un Fractional CXO certificado en menos de 90 días.",
+  "transforma tu LinkedIn en una máquina de generar inbound deals con nuestro programa premium.",
+  "descubre cómo aplicar OKRs y design thinking en tu próxima reorganización trimestral."
+];
+
+const sufijosUrl = [
+  "visionary", "leader", "founder", "mba", "strategist", "executive",
+  "advisor", "global", "official", "pro", "expert", "innovator", "ceo"
+];
+
+const meses = ["Ene.", "Feb.", "Mar.", "Abr.", "May.", "Jun.", "Jul.", "Ago.", "Sep.", "Oct.", "Nov.", "Dic."];
+
 const random = (arr) => arr[Math.floor(Math.random() * arr.length)];
+
+const generarRangoExperiencia = () => {
+  const añosAtras = Math.floor(Math.random() * 7) + 1;
+  const mesAtras = Math.floor(Math.random() * 12);
+  const ahora = new Date();
+  const inicio = new Date(ahora.getFullYear() - añosAtras, mesAtras, 1);
+  const totalMeses = (ahora.getFullYear() - inicio.getFullYear()) * 12 + (ahora.getMonth() - inicio.getMonth());
+  const años = Math.floor(totalMeses / 12);
+  const mesesRest = totalMeses % 12;
+  const partes = [];
+  if (años > 0) partes.push(`${años} año${años !== 1 ? "s" : ""}`);
+  if (mesesRest > 0) partes.push(`${mesesRest} mes${mesesRest !== 1 ? "es" : ""}`);
+  const duracion = partes.join(" ") || "1 mes";
+  return `${meses[inicio.getMonth()]} ${inicio.getFullYear()} - Actualidad · ${duracion}`;
+};
+
+const generarRangoEducacion = () => {
+  const fin = 2008 + Math.floor(Math.random() * 15);
+  const inicio = fin - (Math.floor(Math.random() * 4) + 2);
+  return `${inicio} - ${fin}`;
+};
+
+const generarFechaProyecto = () => {
+  const añosAtras = Math.floor(Math.random() * 4) + 1;
+  const mesAtras = Math.floor(Math.random() * 12);
+  const ahora = new Date();
+  const inicio = new Date(ahora.getFullYear() - añosAtras, mesAtras, 1);
+  return `${meses[inicio.getMonth()]} ${inicio.getFullYear()} - Actualidad`;
+};
 
 export default function App() {
   const [perfil, setPerfil] = useState(null);
@@ -306,6 +412,13 @@ export default function App() {
     const univ = universidades[Math.floor(Math.random() * universidades.length)];
     const carrera = carreras[Math.floor(Math.random() * carreras.length)];
     const proyecto = proyectosDB[Math.floor(Math.random() * proyectosDB.length)];
+    const experiencia = experienciasDB[Math.floor(Math.random() * experienciasDB.length)];
+    const fechasExperiencia = generarRangoExperiencia();
+    const fechasEducacion = generarRangoEducacion();
+    const fechaProyecto = generarFechaProyecto();
+    const adTitulo = random(anunciosTitulo);
+    const adCuerpo = random(anunciosCuerpo);
+    const sufijoUrl = random(sufijosUrl);
 
     const avatar = `https://images.weserv.nl/?url=randomuser.me/api/portraits/${generoImg}/${numImg}.jpg`;
     const cover = `https://images.weserv.nl/?url=picsum.photos/seed/${Math.floor(Math.random() * 1000)}/800/200`;
@@ -321,8 +434,12 @@ export default function App() {
       cover,
       resumen: resumen,
       empresa: empresaActual,
-      educacion: { univ, carrera },
-      proyecto: proyecto
+      educacion: { univ, carrera, fechas: fechasEducacion },
+      proyecto: { ...proyecto, fecha: fechaProyecto },
+      experiencia,
+      fechasExperiencia,
+      ad: { titulo: adTitulo, cuerpo: adCuerpo },
+      sufijoUrl
     });
     setIsLoading(false);
   };
@@ -645,10 +762,10 @@ export default function App() {
               <div className="pb-4 border-b border-[#38434f] w-full border-none">
                 <h3 className="font-semibold text-[17px]">{perfil.headline.split(' @ ')[0]}</h3>
                 <p className="text-[15px]">{perfil.empresa} · Jornada completa</p>
-                <p className="text-sm text-[#8c969e] mt-1">Ene. 2021 - Actualidad · 3 años 4 meses</p>
+                <p className="text-sm text-[#8c969e] mt-1">{perfil.fechasExperiencia}</p>
                 <p className="text-sm text-[#8c969e]">{perfil.ubicacion}</p>
                 <p className="text-[15px] mt-3 leading-relaxed">
-                  Liderando la transición de arquitecturas monolíticas hacia ecosistemas serverless orientados a eventos. Redujimos la latencia del TTI en un 0.4% utilizando Rust y WebAssembly en el edge, generando un impacto transversal en los KPIs del Q3.
+                  {perfil.experiencia}
                 </p>
               </div>
             </div>
@@ -672,7 +789,7 @@ export default function App() {
               <div className="w-full">
                 <h3 className="font-semibold text-[17px]">{perfil.educacion.univ}</h3>
                 <p className="text-[15px]">{perfil.educacion.carrera}</p>
-                <p className="text-sm text-[#8c969e] mt-1">2018 - 2020</p>
+                <p className="text-sm text-[#8c969e] mt-1">{perfil.educacion.fechas}</p>
               </div>
             </div>
           </div>
@@ -694,7 +811,7 @@ export default function App() {
               </div>
               <div className="w-full">
                 <h3 className="font-semibold text-[17px]">{perfil.proyecto.nombre}</h3>
-                <p className="text-sm text-[#8c969e] mt-1">Ene. 2022 - Actualidad</p>
+                <p className="text-sm text-[#8c969e] mt-1">{perfil.proyecto.fecha}</p>
                 <p className="text-[15px] mt-3 leading-relaxed">
                   {perfil.proyecto.desc}
                 </p>
@@ -719,12 +836,12 @@ export default function App() {
               <h2 className="font-semibold text-[15px]">URL pública y perfil</h2>
               <button className="text-[#8c969e] hover:bg-[#38434f] p-1.5 rounded-full"><Pencil className="w-5 h-5" /></button>
             </div>
-            <p className="text-sm text-[#8c969e] break-all">www.linkedin.com/in/{perfil.nombre.toLowerCase().replace(' ', '')}-visionary</p>
+            <p className="text-sm text-[#8c969e] break-all">www.linkedin.com/in/{perfil.nombre.toLowerCase().replace(' ', '')}-{perfil.sufijoUrl}</p>
           </div>
 
           <div className="bg-[#1d2226] rounded-lg border border-[#38434f] p-4 text-center sticky top-20">
             <p className="text-xs text-[#8c969e] text-right mb-2">Promocionado · · ·</p>
-            <p className="text-sm text-[#8c969e] mb-3">Escala tu startup al siguiente nivel de funding.</p>
+            <p className="text-sm text-[#8c969e] mb-3">{perfil.ad.titulo}</p>
             <div className="flex justify-center items-center gap-3 mb-4">
               <img
                 src={perfil.avatar}
@@ -739,7 +856,7 @@ export default function App() {
               <div className="w-12 h-12 bg-[#0a66c2] text-white font-bold flex items-center justify-center rounded-sm">VC</div>
             </div>
             <p className="text-[15px] leading-snug">
-              {perfil.nombre.split(' ')[0]}, descubre cómo liderar la tracción B2B con nuestra masterclass en Growth Loops.
+              {perfil.nombre.split(' ')[0]}, {perfil.ad.cuerpo}
             </p>
             <div className="mt-4 border border-[#71b7fb] text-[#71b7fb] font-semibold px-4 h-8 rounded-full w-full hover:bg-[#71b7fb]/10 transition-colors text-sm inline-flex items-center justify-center cursor-pointer">
               Saber más
