@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, "Segoe UI", Roboto, sans-serif;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
