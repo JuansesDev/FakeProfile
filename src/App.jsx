@@ -490,91 +490,110 @@ export default function App() {
 
   if (!perfil) {
     return (
-      <div className="relative min-h-screen bg-[#000000] text-[#e9eaec] font-sans overflow-hidden flex flex-col">
-        <div
-          className="absolute inset-0 opacity-[0.07]"
-          style={{
-            backgroundImage:
-              "linear-gradient(#71b7fb 1px, transparent 1px), linear-gradient(90deg, #71b7fb 1px, transparent 1px)",
-            backgroundSize: "48px 48px",
-          }}
-        />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#0a66c2] rounded-full blur-[180px] opacity-20 pointer-events-none" />
-
-        <header className="relative z-10 flex items-center justify-between px-6 md:px-12 py-6">
-          <div className="flex items-center gap-3">
-            <div className="bg-[#0a66c2] text-white font-bold text-xl rounded shadow-lg shadow-[#0a66c2]/30 w-10 h-10 flex items-center justify-center tracking-tighter">
-              in
+      <div className="min-h-screen bg-[#000000] text-[#e9eaec] font-sans flex flex-col">
+        <header className="border-b border-[#38434f]">
+          <div className="max-w-6xl mx-auto px-6 h-14 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <div className="bg-[#0a66c2] text-white font-bold text-base rounded w-8 h-8 flex items-center justify-center tracking-tighter">
+                in
+              </div>
+              <span className="font-semibold">FakeProfile</span>
             </div>
-            <span className="font-semibold text-lg tracking-tight">FakeProfile</span>
+            <nav className="flex items-center gap-1">
+              <a
+                href="https://github.com/JuansesDev/FakeProfile"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden sm:flex items-center px-4 h-9 text-sm text-[#8c969e] hover:text-white hover:bg-[#1d2226] rounded-full transition-colors"
+              >
+                GitHub
+              </a>
+              <button
+                onClick={generarPerfil}
+                className="px-5 h-9 text-sm font-semibold text-[#71b7fb] border border-[#71b7fb] rounded-full hover:bg-[#71b7fb]/10 transition-colors"
+              >
+                Empezar
+              </button>
+            </nav>
           </div>
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-[#8c969e] hover:text-white text-sm transition-colors hidden sm:block"
-          >
-            GitHub →
-          </a>
         </header>
 
-        <main className="relative z-10 flex-1 flex flex-col items-center justify-center px-6 text-center">
-          <div className="inline-flex items-center gap-2 px-4 h-8 rounded-full bg-[#0a66c2]/10 border border-[#0a66c2]/30 text-[#71b7fb] text-xs font-semibold mb-8 tracking-wide uppercase">
-            <span className="w-1.5 h-1.5 bg-[#71b7fb] rounded-full animate-pulse"></span>
-            Powered by humo corporativo
-          </div>
-
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-[1.05] tracking-tight max-w-4xl">
-            Tu próximo{" "}
-            <span className="bg-gradient-to-r from-[#71b7fb] to-[#0a66c2] bg-clip-text text-transparent">
-              CEO visionario
-            </span>
-            <br />
-            está a un click.
-          </h1>
-
-          <p className="text-[#8c969e] max-w-2xl mb-10 text-lg md:text-xl leading-relaxed">
-            Genera perfiles imposibles de LinkedIn con cargos inflados, lemas
-            motivacionales y proyectos que jamás pasarían un code review.
-            Comparte el resultado y deja que tus contactos adivinen si es real.
-          </p>
-
-          <button
-            onClick={generarPerfil}
-            className="group relative bg-[#0a66c2] hover:bg-[#0a66c2]/90 text-white font-semibold px-10 h-14 rounded-full transition-all text-lg shadow-[0_0_60px_rgba(10,102,194,0.5)] hover:shadow-[0_0_80px_rgba(10,102,194,0.8)] hover:scale-[1.03]"
-          >
-            <span className="inline-flex items-center gap-2">
-              Generar mi perfil
-              <span className="group-hover:translate-x-1 transition-transform">→</span>
-            </span>
-          </button>
-
-          <div className="grid grid-cols-3 gap-8 md:gap-16 mt-16 max-w-2xl w-full">
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white">3.2B+</div>
-              <div className="text-xs md:text-sm text-[#8c969e] mt-1">Combinaciones únicas</div>
+        <main className="flex-1 flex items-center">
+          <div className="max-w-6xl mx-auto px-6 py-12 md:py-20 grid md:grid-cols-5 gap-10 md:gap-12 items-center w-full">
+            <div className="md:col-span-3">
+              <h1 className="text-4xl md:text-5xl lg:text-[56px] text-[#dcc28c] font-light leading-[1.1] mb-8 max-w-xl">
+                Te damos la bienvenida a tu próximo perfil corporativo.
+              </h1>
+              <p className="text-[#8c969e] text-base md:text-lg leading-relaxed max-w-md mb-8">
+                Generador de perfiles parodia de LinkedIn. Cargos absurdos,
+                lemas motivacionales y proyectos que suenan reales hasta que
+                los lees con atención.
+              </p>
+              <button
+                onClick={generarPerfil}
+                className="bg-[#0a66c2] hover:bg-[#0a66c2]/90 text-white font-semibold px-8 h-12 rounded-full text-base transition-colors"
+              >
+                Generar perfil
+              </button>
+              <p className="text-[#8c969e] text-sm mt-6 max-w-md">
+                Todos los perfiles son inventados. Si quieres aportar nuevas
+                descripciones o proyectos, los PRs son bienvenidos en{" "}
+                <a
+                  href="https://github.com/JuansesDev/FakeProfile"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#71b7fb] hover:underline"
+                >
+                  el repo
+                </a>
+                .
+              </p>
             </div>
-            <div className="text-center border-x border-[#38434f]">
-              <div className="text-3xl md:text-4xl font-bold text-white">0%</div>
-              <div className="text-xs md:text-sm text-[#8c969e] mt-1">Perfiles reales</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white">100%</div>
-              <div className="text-xs md:text-sm text-[#8c969e] mt-1">Sinergias activadas</div>
-            </div>
-          </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-3 mt-12 max-w-2xl">
-            {["Cargos absurdos", "Lemas motivacionales", "Proyectos imposibles", "Universidades top", "Avatares random", "Descarga PNG"].map((f) => (
-              <span key={f} className="px-3 h-7 inline-flex items-center rounded-full bg-[#1d2226] border border-[#38434f] text-xs text-[#8c969e]">
-                {f}
-              </span>
-            ))}
+            <div className="md:col-span-2 hidden md:block">
+              <div className="bg-[#1d2226] border border-[#38434f] rounded-lg overflow-hidden shadow-2xl">
+                <div className="h-20 bg-gradient-to-br from-[#0a66c2] via-[#38434f] to-[#1d2226]"></div>
+                <div className="px-5 pb-5">
+                  <div className="w-20 h-20 rounded-full bg-[#38434f] border-4 border-[#1d2226] -mt-10 mb-3 flex items-center justify-center">
+                    <div className="w-10 h-10 rounded-full bg-[#1d2226]"></div>
+                  </div>
+                  <div className="space-y-2">
+                    <div className="h-3 bg-[#38434f] rounded w-2/3"></div>
+                    <div className="h-2 bg-[#38434f] rounded w-full"></div>
+                    <div className="h-2 bg-[#38434f] rounded w-5/6"></div>
+                  </div>
+                  <div className="flex items-center gap-2 mt-3 text-[10px] text-[#8c969e]">
+                    <span>500+ contactos</span>
+                  </div>
+                  <div className="flex gap-2 mt-4">
+                    <div className="h-7 px-3 bg-[#71b7fb]/20 border border-[#71b7fb]/40 rounded-full flex items-center">
+                      <div className="h-2 w-12 bg-[#71b7fb]/60 rounded"></div>
+                    </div>
+                    <div className="h-7 px-3 bg-[#38434f] rounded-full flex items-center">
+                      <div className="h-2 w-10 bg-[#8c969e] rounded"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </main>
 
-        <footer className="relative z-10 text-center text-[#8c969e] text-xs py-6 px-6">
-          Hecho con <span className="text-[#71b7fb]">café</span> y demasiadas reuniones que pudieron ser un email.
+        <footer className="border-t border-[#38434f] py-5 px-6">
+          <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#8c969e]">
+            <p>Sátira al ecosistema corporativo de LinkedIn.</p>
+            <p>
+              Hecho por{" "}
+              <a
+                href="https://github.com/JuansesDev"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#71b7fb] hover:underline"
+              >
+                @JuansesDev
+              </a>
+            </p>
+          </div>
         </footer>
       </div>
     );
